@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For Sowmya Sree ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      font-family: "Segoe UI", sans-serif;
+      text-align: center;
+      color: white;
+      overflow: hidden;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 750px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      font-size: 2.6rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      white-space: pre-line;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 14px 28px;
+      font-size: 16px;
+      border: none;
+      border-radius: 12px;
+      background: white;
+      color: #ff4b7d;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #ffe3ec;
+      transform: scale(1.07);
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .heart {
+      position: absolute;
+      color: rgba(255,255,255,0.75);
+      font-size: 22px;
+      animation: float linear infinite;
+    }
+
+    @keyframes float {
+      from { transform: translateY(100vh); }
+      to { transform: translateY(-10vh); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Background Music -->
+  <audio autoplay loop>
+    <source src="Inthandham.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="card">
+    <h1>Sowmya Sree ❤️</h1>
+
+    <p>
+Happy Valentine’s Day, my love.
+
+Life has changed in so many ways since the day we chose each other,
+but one thing has always remained constant—my love for you.
+
+Through busy days, quiet nights, laughter, challenges, and dreams,
+you have been my strongest support and my greatest blessing.
+
+Marriage with you is not just about sharing a home;
+it is about sharing every heartbeat, every hope,
+and every little moment that makes life meaningful.
+
+Thank you for standing beside me, believing in me,
+and loving me in ways words can never fully express.
+
+I promise to keep choosing you, caring for you,
+and growing with you every single day.
+
+You are my today, my tomorrow, and my forever. ❤️
+    </p>
+
+    <button onclick="finalSurprise()">
+      Click for a Surprise 💖
+    </button>
+  </div>
+
+  <!-- Floating hearts animation -->
+  <script>
+    for (let i = 0; i < 25; i++) {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerHTML = "❤️";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+      document.body.appendChild(heart);
+    }
+
+    function finalSurprise() {
+      alert("I love you forever, Sowmya ❤️");
+    }
+  </script>
+
+</body>
+</html>
